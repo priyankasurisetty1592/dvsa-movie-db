@@ -1,4 +1,4 @@
-# Movie DB Test Automation
+# Movie DB Test Automation setup
 
 Automated tests for The Movie Database using Playwright.
 
